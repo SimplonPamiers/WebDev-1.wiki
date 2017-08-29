@@ -23,6 +23,7 @@ Retrouver le calendrier prévisionnel ici..
 * Dimanche soir minuit : fin des dépôts des rendus sur GitHub
 * Lundi : 
     * définir les rendus de la semaine 
+    * restituer un exercice
     * corriger des exercices choisis
 * Mardi : 
     * réaliser des katas 
