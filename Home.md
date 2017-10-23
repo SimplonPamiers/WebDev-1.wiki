@@ -21,7 +21,7 @@ Vous trouverez toutes les informations utiles sur l'organisation de la formation
 
 Retrouver le calendrier détaillé sur le Google Agenda de la formation Pamiers (le lien vous sera communiqué par le formateur).
 
-Retrouver le calendrier prévisionnel ici..
+Retrouver le calendrier prévisionnel 
 
 ## Organisation d'une journée type
 * Veille
