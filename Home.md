@@ -19,23 +19,6 @@ Retrouver le calendrier détaillé sur le Google Agenda de la formation Pamiers 
 
 Retrouver le calendrier prévisionnel ici..
 
-_## Organisation d'une semaine type_
-_* Dimanche soir minuit : fin des dépôts des rendus sur GitHub_
-_* Lundi : _
-    _* définir les rendus de la semaine _
-    _* restituer un exercice_
-    _* corriger des exercices choisis_
-_* Mardi : _
-    _* réaliser des katas _
-    _* et/ou suivre une MasterClass_
-_* Mercredi :  réviser en live coding_
-_* Jeudi : _
-    _* travailler en binôme sur des exercices (randori/switch) _
-    _* et/ou TRE, titre pro, insertion..._
-_* Vendredi_
-    _* show and tell (4 apprenants)_
-    _* réaliser son projet perso_
-
 ## Organisation d'une journée type
 * Veille
 * Apprentissage
