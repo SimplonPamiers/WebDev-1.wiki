@@ -4,12 +4,12 @@ Vous trouverez toutes les informations utiles sur l'organisation de la formation
 
 ## Organisation sur l'année
 * La formation : 2 novembre 2017 au 11 octobre 2018
-* Le stage : X 2018 au X 2018
+* Le stage : 14 mai 2018 au 20 juillet 2018
 * La certif : mi-novembre 2018 (les dates précises seront communiquées ultérieurement)
 * Les vacances:
-    * 26 février 2018 au 2 mars 2018
+    * 19 au 23 février 2018 
     * 7 au 11 mai 2018
-    * 2 au 6 juillet 2018
+    * 10 au 17 août 2018
 * Les jours off:
     * 26 décembre 2017
     * 2 janvier 2018
