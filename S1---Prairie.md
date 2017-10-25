@@ -1,6 +1,6 @@
 Jeudi 2 novembre 2017
 * Matin
-    * Petit déj/Questions croisées 
+    * Petit déj 
     * Présentation générale (Simplon, pédagogie, titre pro, programme journalier, hebdo, année)
     * Présentation des parrains
     * Présentation croisée du voisin de droite
