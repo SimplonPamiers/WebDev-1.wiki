@@ -1,10 +1,10 @@
-Lundi 5 Novembre 2017
+Lundi 6 Novembre 2017
 * Matin
     * Veille: Git, github, kezako?
     * Utiliser Github: créer son profil, déposer des dossiers, créer sa page internet
 
     --> Le 1er dépôt créé sera celui du CV: créer une branche V1 dans laquelle vous déposerez votre CV.
-    * Installer git sur son ordinateur, créer un dépôt local, connecter son dépôt local à son dépôt github"
+    * Installer git sur son ordinateur, créer un dépôt local, connecter son dépôt local à son dépôt github
 
 * Après-midi
     * Standup meeting
@@ -12,7 +12,8 @@ Lundi 5 Novembre 2017
     * Projet #1 = CV
 
 
-Mardi 6 Novembre 2017
+
+Mardi 7 Novembre 2017
 * Matin
     * Veille : Utiliser les lignes de commande Ubuntu
     * Retour des 1ers jours
@@ -21,3 +22,21 @@ Mardi 6 Novembre 2017
 * Après-midi
     * Standup meeting
     * Projet #1 = CV
+
+
+
+Mercredi 8 Novembre 2017
+* Matin
+    * Veille : Organiser le travail de groupe
+    * Connaître les métiers du web
+
+    --> 3 groupes - Réaliser un schéma qui permet de répondre à ces questions: 
+            * Quels sont les métiers du web?
+            * Quel est sa mission principale?
+            * A quel moment interviennent-ils?
+            * Sur quelle partie du site internet interviennent-ils?
+            * Quelles interactions existent entre ces différents métiers?
+
+* Après-midi
+    * Standup meeting
+    * Projet#2 = JSCalcuatrice 
