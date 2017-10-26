@@ -1,4 +1,4 @@
-Jeudi 2 novembre 2017
+# Jeudi 2 novembre 2017
 * Matin
     * Petit déj 
     * Présentation générale (Simplon, pédagogie, titre pro, programme journalier, hebdo, année)
@@ -13,7 +13,7 @@ Jeudi 2 novembre 2017
 
 
 
-Vendredi 3 novembre 2017
+# Vendredi 3 novembre 2017
 * Matin
     * Veille : méthode de recherche d'informations QQOQCCP
     * Travail de groupe : Connaître les éléments constituant une page internet
