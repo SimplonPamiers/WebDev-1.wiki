@@ -35,3 +35,5 @@
     * Projet#3 = défi intégration
     * Sprint review
     * Retrospective / analyse de la méthode de travail
+
+* Rendu __Défi#3__
