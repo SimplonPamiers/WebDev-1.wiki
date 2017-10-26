@@ -23,6 +23,7 @@
     * Standup meeting
     * Projet #1 = CV
 
+* __Rendu = Wireframe CV__
 
 
 # Mercredi 8 Novembre 2017
@@ -30,12 +31,13 @@
     * Veille : Organiser le travail de groupe
     * Connaître les métiers du web
 
-    --> 3 groupes - Réaliser un schéma qui permet de répondre à ces questions: 
-             * Quels sont les métiers du web?
-             * Quel est sa mission principale?
-             * A quel moment interviennent-ils?
-             * Sur quelle partie du site internet interviennent-ils?
-             * Quelles interactions existent entre ces différents métiers?
+    --> 3 groupes - Réaliser un schéma qui permet de répondre à ces questions:
+
+        - Quels sont les métiers du web?
+        - Quel est sa mission principale?
+        - A quel moment interviennent-ils?
+        - Sur quelle partie du site internet interviennent-ils?
+        - Quelles interactions existent entre ces différents métiers?
 
 * Après-midi
     * Standup meeting
