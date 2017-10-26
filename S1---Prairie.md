@@ -32,4 +32,4 @@
 
       https://github.com/SimplonPamiers/WebDev-1/blob/master/Projet%231_CV.pdf
  
-* __ Rendu = Wireframe CV __
+* __Rendu = Wireframe CV__
