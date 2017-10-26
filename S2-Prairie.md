@@ -9,7 +9,7 @@
 * Après-midi
     * Standup meeting
     * Présentation consigne 'rédiger une charte de vie'
-    * Projet #1 = CV
+    * Projet#1 = CV
 
 
 
@@ -21,7 +21,7 @@
 
 * Après-midi
     * Standup meeting
-    * Projet #1 = CV
+    * Projet#1 = CV
 
 * __Rendu = Wireframe CV__
 
@@ -42,3 +42,28 @@
 * Après-midi
     * Standup meeting
     * Projet#2 = JSCalcuatrice 
+
+
+# Jeudi 9 novembre 2017
+* Matin
+    * Veille : les méthodes agiles
+    * Signature de la charte de vie
+    * Brainstorming: Comprendre comment réussir/louper sa formation 
+    * Travail de groupe: Kanban et cycle en V
+
+    --> 2 groupes: 1 recherche sur le Kanban + 1 recherche sur le cycle en V
+- 30 min de recherche - 10 min pour préparer la restitution - 10 min de restitution par groupe
+
+Chaque sous-groupe répond aux questions suivantes:
+ 
+        - C'est quoi?
+        - La méthode
+        - Les outils disponibles?
+        - Les avantages
+        - Les inconvénients
+
+* Après-midi
+    * Standup meeting
+    * Projet#2 = JSCalcuatrice 
+
+* __Rendu = Charte + Projet#2__ 
