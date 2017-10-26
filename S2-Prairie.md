@@ -72,10 +72,9 @@ Chaque sous-groupe répond aux questions suivantes:
 # Vendredi 10 Novembre 2017
 
 * Matin
-    * Veille: Les frameworks CSS
-    * Activité T**g***
-    * Projet#3 = défi intégration
+    * Veille: Les bases de données
+    * Découvrir les bases de données - Activité 1: Inventaire
 
 * Après-midi
     * Standup meeting
-    * Projet#3 = défi intégration
+    * Découvrir les bases de données - Activité 1: Inventaire - suite
