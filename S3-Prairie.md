@@ -1,0 +1,37 @@
+# Lundi 13 Novembre 2017
+
+* Matin
+    * Veille: Les frameworks CSS
+    * Activité T%$g***
+    * Projet#3 = défi intégration
+
+* Après-midi
+    * Standup meeting
+    * Projet#3 = défi intégration
+
+
+# Mardi 14 Novembre 2017
+
+* Matin
+    * Veille: Le php
+    * Projet#3 = défi intégration
+
+* Après-midi
+    * Standup meeting
+    * Projet#3 = défi intégration
+
+
+# Mercredi 15 Novembre 2017
+
+* Matin
+    * Veille: Emploi, métier et compétence
+    * Travail en groupe :  Réaliser un arbre des compétences
+
+    --> 3 sous-groupes - 2h45 préparation - 10 min de restitution en groupe
+    * Projet#3 = défi intégration
+
+* Après-midi
+    * Standup meeting
+    * Projet#3 = défi intégration
+    * Sprint review
+    * Retrospective / analyse de la méthode de travail
