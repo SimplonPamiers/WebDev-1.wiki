@@ -67,3 +67,15 @@ Chaque sous-groupe répond aux questions suivantes:
     * Projet#2 = JSCalcuatrice 
 
 * __Rendu = Charte + Projet#2__ 
+
+
+# Vendredi 10 Novembre 2017
+
+* Matin
+    * Veille: Les frameworks CSS
+    * Activité T**g***
+    * Projet#3 = défi intégration
+
+* Après-midi
+    * Standup meeting
+    * Projet#3 = défi intégration
