@@ -1,7 +1,7 @@
 # Jeudi 2 novembre 2017
 * Matin
     * Petit déj 
-    * Présentation générale (Simplon, pédagogie, titre pro, programme journalier, hebdo, année)
+    * Présentation générale
     * Présentation des parrains
     * Présentation croisée du voisin de droite
 
@@ -32,4 +32,4 @@
 
       https://github.com/SimplonPamiers/WebDev-1/blob/master/Projet%231_CV.pdf
  
-* Rendu = Wireframe CV
+* __ Rendu = Wireframe CV __
