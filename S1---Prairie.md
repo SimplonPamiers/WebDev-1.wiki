@@ -22,4 +22,6 @@ Vendredi 3 novembre 2017
     * standup meeting
     * présentation projet vidéo d'un dev 
     * présentation consigne 'rédiger une charte de vie'
-    * Projet #1 = CV 
+    * Projet #1 = CV
+      https://github.com/SimplonPamiers/WebDev-1/blob/master/Projet%231_CV.pdf
+ 
