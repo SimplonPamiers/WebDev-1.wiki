@@ -1,4 +1,4 @@
-Lundi 6 Novembre 2017
+# Lundi 6 Novembre 2017
 * Matin
     * Veille: Git, github, kezako?
     * Utiliser Github: créer son profil, déposer des dossiers, créer sa page internet
@@ -13,7 +13,7 @@ Lundi 6 Novembre 2017
 
 
 
-Mardi 7 Novembre 2017
+# Mardi 7 Novembre 2017
 * Matin
     * Veille : Utiliser les lignes de commande Ubuntu
     * Retour des 1ers jours
@@ -25,17 +25,17 @@ Mardi 7 Novembre 2017
 
 
 
-Mercredi 8 Novembre 2017
+# Mercredi 8 Novembre 2017
 * Matin
     * Veille : Organiser le travail de groupe
     * Connaître les métiers du web
 
     --> 3 groupes - Réaliser un schéma qui permet de répondre à ces questions: 
-            * Quels sont les métiers du web?
-            * Quel est sa mission principale?
-            * A quel moment interviennent-ils?
-            * Sur quelle partie du site internet interviennent-ils?
-            * Quelles interactions existent entre ces différents métiers?
+             * Quels sont les métiers du web?
+             * Quel est sa mission principale?
+             * A quel moment interviennent-ils?
+             * Sur quelle partie du site internet interviennent-ils?
+             * Quelles interactions existent entre ces différents métiers?
 
 * Après-midi
     * Standup meeting
