@@ -32,3 +32,4 @@ Vendredi 3 novembre 2017
 
       https://github.com/SimplonPamiers/WebDev-1/blob/master/Projet%231_CV.pdf
  
+* Rendu = Wireframe CV
