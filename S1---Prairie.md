@@ -6,7 +6,7 @@
     * Présentation croisée du voisin de droite
 
 * Après-midi
-    * Répartition de la veille de la semaine
+    * Répartition de la veille de la semaine et de la météo du jour
     * Présentation des obligations administratives (règlement, émargement...)
     * Installer UBUNTU et un éditeur de texte
     * Utiliser les outils de la promo: slack+ channel, drive, agenda et wiki github
