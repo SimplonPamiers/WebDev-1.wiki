@@ -8,7 +8,6 @@
 
 * Après-midi
     * Standup meeting
-    * Présentation consigne 'rédiger une charte de vie'
     * Projet#1 = CV
 
 
