@@ -4,7 +4,8 @@
     * Utiliser Github: créer son profil, déposer des dossiers, créer sa page internet
 
     --> Le 1er dépôt créé sera celui du CV: créer une branche V1 dans laquelle vous déposerez votre CV.
-    * Installer git sur son ordinateur, créer un dépôt local, connecter son dépôt local à son dépôt github
+
+    --> Installer git sur son ordinateur, créer un dépôt local, connecter son dépôt local à son dépôt github
 
 * Après-midi
     * Standup meeting
@@ -30,13 +31,17 @@
     * Veille : Organiser le travail de groupe
     * Connaître les métiers du web
 
-    --> 3 groupes - Réaliser un schéma qui permet de répondre à ces questions:
+    --> 3 groupes - 1h25 de recherche - 20 min pour préparer la restitution - 20 min de restitution par groupe 
+
+    --> Réaliser un schéma qui permet de répondre à ces questions:
 
         - Quels sont les métiers du web?
         - Quel est sa mission principale?
         - A quel moment interviennent-ils?
         - Sur quelle partie du site internet interviennent-ils?
         - Quelles interactions existent entre ces différents métiers?
+
+
 
 * Après-midi
     * Standup meeting
@@ -51,7 +56,8 @@
     * Travail de groupe: Kanban et cycle en V
 
     --> 2 groupes: 1 recherche sur le Kanban + 1 recherche sur le cycle en V
-- 30 min de recherche - 10 min pour préparer la restitution - 10 min de restitution par groupe
+
+    --> 30 min de recherche - 10 min pour préparer la restitution - 10 min de restitution par groupe
 
 Chaque sous-groupe répond aux questions suivantes:
  
