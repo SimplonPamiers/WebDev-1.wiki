@@ -25,11 +25,13 @@ Retrouver le calendrier prévisionnel sur la page d'accueil (onglet <>code)
 
 https://github.com/SimplonPamiers/WebDev-1/blob/master/calendrier_pr%C3%A9visionnel_formation_Pamiers_v2.pdf
 
+
 ## Organisation d'une journée type
 * Veille
+* Météo du jour
 * Apprentissage
 * Pause repas
 * Projet
 
-
+Le lien du document de la météo du jour vous sera fourni par la formatrice à la rentrée.
 
