@@ -1,6 +1,6 @@
 Tous les jours, une veille est réalisée par un ou des apprenants.
 Selon les semaines, le thème est libre ou imposé.
-La restitution de la veille dure 30 minutes: 2O min de présentation + 10 min d'échange
+La restitution de la veille dure 30 minutes: 20 min de présentation + 10 min d'échange
 La présentation est une présentation orale avec un support visuel.
 
 Points abordés par la présentation:
