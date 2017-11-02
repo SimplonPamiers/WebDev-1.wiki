@@ -23,7 +23,7 @@
     * Standup meeting
     * Projet#1 = CV
 
-* __Rendu = Wireframe CV__
+* __Rendu = L2 et L3 CV__
 
 
 # Mercredi 8 Novembre 2017
