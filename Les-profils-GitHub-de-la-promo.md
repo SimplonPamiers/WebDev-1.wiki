@@ -2,8 +2,11 @@
 
 * Chénel Julien https://github.com/julienchenel
 * Gileabert Philippine https://github.com/GILABERTPhilippine
-* Lukas Lepez https://github.com/LukasLepez
-* Marty Nicolas https://github.com/NicoSimplon
-* Piras Johanna https://github.com/JohannaPIRAS
-* Mikaël Gueguen  https://github.com/Mikael3
+* Gueguen Mikaël https://github.com/Mikael3
 * Lefeuvre Mehdi https://github.com/Sh3nr0n
+* Lepez Lukas https://github.com/LukasLepez
+* Marty Nicolas https://github.com/NicoSimplon
+* Pineiro Thomas https://github.com/ThomasPineiro
+* Piras Johanna https://github.com/JohannaPIRAS
+
+
