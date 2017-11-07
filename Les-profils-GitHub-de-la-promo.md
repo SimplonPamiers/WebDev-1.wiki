@@ -1,7 +1,7 @@
 * Andrieux Marjorie Https://github.com/MarjorieAndrieux
 * Angot Pierre Loïc https://github.com/poulpass
 * Chénel Julien https://github.com/julienchenel
-* De Brito Philippe https://github.com/philippe debrito 
+* De Brito Philippe https://github.com/philippedebrito 
 * Dupuy Denis https://github.com/DenisDupuy
 * Gileabert Philippine https://github.com/GILABERTPhilippine
 * Gueguen Mikaël https://github.com/Mikael3
