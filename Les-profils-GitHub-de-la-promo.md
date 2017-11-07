@@ -1,5 +1,6 @@
 Écrivez sur cette page votre nom, prénom et le lien de votre profil
 
+* Angot Pierre Loïc https://github.com/poulpass
 * Chénel Julien https://github.com/julienchenel
 * De Brito Philippe https://github.com/philippe debrito 
 * Gileabert Philippine https://github.com/GILABERTPhilippine
@@ -9,5 +10,6 @@
 * Marty Nicolas https://github.com/NicoSimplon
 * Pineiro Thomas https://github.com/ThomasPineiro
 * Piras Johanna https://github.com/JohannaPIRAS
+* Retore Vincent https://github.com/SoinSoin
 
 
