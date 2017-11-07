@@ -10,6 +10,7 @@
 * Lefeuvre Mehdi https://github.com/Sh3nr0n
 * Lepez Lukas https://github.com/LukasLepez
 * Marty Nicolas https://github.com/NicoSimplon
+* Perendevy Loraine https://github.com/PLoraine
 * Pineiro Thomas https://github.com/ThomasPineiro
 * Piras Johanna https://github.com/JohannaPIRAS
 * Retore Vincent https://github.com/SoinSoin
