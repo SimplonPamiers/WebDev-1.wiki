@@ -2,6 +2,7 @@
 
 * Matin
     * Veille: Les frameworks CSS + Organiser le travail de groupe
+    * Distribution des veilles
     * Activité T%$g***
     * Projet#3 = défi intégration
 
