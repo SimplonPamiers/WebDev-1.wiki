@@ -1,7 +1,7 @@
 # Lundi 13 Novembre 2017
 
 * Matin
-    * Veille: Les frameworks CSS
+    * Veille: Les frameworks CSS + Organiser le travail de groupe
     * Activité T%$g***
     * Projet#3 = défi intégration
 
