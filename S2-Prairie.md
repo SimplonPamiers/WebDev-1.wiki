@@ -35,11 +35,11 @@
 
     --> Réaliser un schéma qui permet de répondre à ces questions:
 
-        - Quels sont les métiers du web?
-        - Quel est sa mission principale?
-        - A quel moment interviennent-ils?
-        - Sur quelle partie du site internet interviennent-ils?
-        - Quelles interactions existent entre ces différents métiers?
+        - Quels sont les métiers du web ?
+        - Quel est la mission principale de chaque métier ?
+        - A quel moment interviennent-ils ?
+        - Sur quelle partie du site internet interviennent-ils ?
+        - Quelles interactions existent entre ces différents métiers ?
 
 
 
