@@ -39,6 +39,15 @@
 
 * __Rendu Défi#3__
 
+# Jeudi 16 Novembre 2017
+
+* Matin
+    * Veille: Les personnalités d'apprentissage
+    * Revue de code
+
+* Après-midi
+    * Standup meeting
+    * 
 
 # Vendredi 17 Novembre 2017
 
