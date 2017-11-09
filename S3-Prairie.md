@@ -38,3 +38,8 @@
     * Retrospective / analyse de la méthode de travail
 
 * __Rendu Défi#3__
+
+
+# Vendredi 17 Novembre 2017
+
+Journée détente
