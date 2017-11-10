@@ -4,6 +4,7 @@
     * Veille: Les frameworks CSS + Organiser le travail de groupe
     * Distribution des veilles
     * Activité T%$g***
+    * Installation du GLPI
     * Projet#3 = défi intégration
 
 * Après-midi
@@ -33,6 +34,7 @@
 
 * Après-midi
     * Standup meeting
+    * Élection des délégués
     * Projet#3 = défi intégration
     * Sprint review
     * Retrospective / analyse de la méthode de travail
