@@ -49,7 +49,8 @@
 
 * Après-midi
     * Standup meeting
-    * 
+    * Retour sur la semaine
+    * Rechercher un emploi
 
 # Vendredi 17 Novembre 2017
 
