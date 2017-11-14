@@ -44,13 +44,17 @@
 # Jeudi 16 Novembre 2017
 
 * Matin
-    * Veille: Les personnalités d'apprentissage
+    * Veille: Les personnalités d'apprentissage 
     * Revue de code
 
 * Après-midi
     * Standup meeting
+    * Rechercher un emploi en Ariège
+    
+    --> Travail individuel :  1H pour rechercher un maximum d'offre d'emplois pour des postes que vous pourriez potentiellement occuper à la fin de la formation.
+    * Veille php
     * Retour sur la semaine
-    * Rechercher un emploi
+    
 
 # Vendredi 17 Novembre 2017
 
