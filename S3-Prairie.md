@@ -15,7 +15,7 @@
 # Mardi 14 Novembre 2017
 
 * Matin
-    * Veille: Le php
+    * Veille: Le php - annulée :(
     * Projet#3 = défi intégration
 
 * Après-midi
@@ -51,8 +51,8 @@
     * Standup meeting
     * Rechercher un emploi en Ariège
     
-    --> Travail individuel :  1H pour rechercher un maximum d'offre d'emplois pour des postes que vous pourriez potentiellement occuper à la fin de la formation.
-    * Veille php
+    --> Travail individuel :  1H pour rechercher un maximum d'offres d'emploi pour des postes que vous pourriez potentiellement occuper à la fin de la formation.
+    * Veille : Le php
     * Retour sur la semaine
     
 
