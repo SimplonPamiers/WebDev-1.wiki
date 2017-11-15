@@ -53,6 +53,7 @@
     
     --> Travail individuel :  1H pour rechercher un maximum d'offres d'emploi pour des postes que vous pourriez potentiellement occuper à la fin de la formation.
     * Retour sur la semaine
+    * présentation du titre professionnel
     
 
 # Vendredi 17 Novembre 2017
