@@ -3,11 +3,12 @@
 * Matin
     * Veille: Les wireframes
     * Présentation - 2 personnes
-    * Retour sur la semaine
+    * Projet météo - Etude du besoin
 
 
 * Après-midi
     * Standup meeting
+    * Projet météo - Maquette
 
 
 # Mardi 21 Novembre 2017
@@ -15,9 +16,11 @@
 * Matin
     * Veille: schéma entité-association 
     * Présentation - 2 personnes
+    * Projet météo - suite
 
 * Après-midi
     * Standup meeting
+    * Projet météo - suite
 
 
 # Mercredi 22 Novembre 2017
@@ -29,6 +32,7 @@
 
 * Après-midi
     * Standup meeting
+    * Projet météo - suite
 
 
 # Jeudi 23 Novembre 2017
@@ -40,6 +44,7 @@
 
 * Après-midi
     * Standup meeting
+    * Projet météo - suite
 
 
 # Vendredi 24 Novembre 2017
@@ -49,3 +54,6 @@
     * Présentation - 2 personnes
     * Revue de code
 
+* Après-midi
+    * Standup meeting
+    * Projet météo - suite
