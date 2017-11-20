@@ -8,6 +8,7 @@
 
 * Après-midi
     * Standup meeting
+    * questionnaire Simplon
     * Projet météo - Maquette
 
 
