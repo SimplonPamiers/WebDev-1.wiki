@@ -1,7 +1,7 @@
 # Lundi 20 Novembre 2017
 
 * Matin
-    * Veille: Les wireframes + Emploi, métier et compétences
+    * Veille: Les wireframes + Emploi, métiers et compétences
     * Présentation - 2 personnes
     * Projet météo - Etude du besoin
 
