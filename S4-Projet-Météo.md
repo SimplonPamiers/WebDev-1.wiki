@@ -43,6 +43,13 @@
     * Présentation - 2 personnes
     * Kata
 
+Kata :
+
+En Javascript, écrire une fonction “masquer()” telle que :
+
+1 string en entrée
+remplace tous les caractères sauf les 4 derniers par “#”
+
 * Après-midi
     * Standup meeting
     * Projet météo - suite
