@@ -43,7 +43,7 @@
     * Présentation - 2 personnes
     * Kata
 
-Kata :
+##Kata :
 
 En Javascript, écrire une fonction “masquer()” telle que :
 
