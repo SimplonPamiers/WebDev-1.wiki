@@ -4,6 +4,7 @@
     * Veille: Les intelligences
     * Présentation - 2 personnes
     * Projet météo - 
+
 __pause repas plus tôt!!__
 
 * Après-midi
@@ -46,6 +47,7 @@ __pause repas plus tôt!!__
 * Après-midi
     * Standup meeting
     * Séance cinéma - les interviews des web-dev!
+
 __Rendu: Vidéo web dév__
 
 # Vendredi 1 décembre 2017
