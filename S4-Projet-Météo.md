@@ -48,7 +48,7 @@
 En Javascript, écrire une fonction “masquer()” telle que :
 
 1 string en entrée
-remplace tous les caractères sauf les 4 derniers par “#”
+remplace les 4 derniers caractères par “#”
 ```
 * Après-midi
     * Standup meeting
