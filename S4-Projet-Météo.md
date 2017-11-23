@@ -9,7 +9,7 @@
 * Après-midi
     * Standup meeting
     * questionnaire Simplon
-    * Projet météo - Maquette
+    * Projet météo - Wireframe
 
 
 # Mardi 21 Novembre 2017
@@ -17,11 +17,11 @@
 * Matin
     * Veille: schéma entité-association 
     * Présentation - 2 personnes
-    * Projet météo - suite
+    * Projet météo - Wireframe
 
 * Après-midi
     * Standup meeting
-    * Projet météo - suite
+    * Projet météo - Diagramme d'état
 
 
 # Mercredi 22 Novembre 2017
@@ -29,11 +29,13 @@
 * Matin
     * Veille: Php
     * Présentation - 2 personnes
-    * Live coding
+    * Projet météo - Diagramme d'état
+    
 
 * Après-midi
     * Standup meeting
-    * Projet météo - suite
+    * Live coding
+    
 
 
 # Jeudi 23 Novembre 2017
