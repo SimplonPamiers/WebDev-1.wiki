@@ -45,10 +45,8 @@
 
 #### Kata :
 ```
-En Javascript, écrire une fonction “masquer()” telle que :
-
-1 string en entrée
-remplace les 4 derniers caractères par “#”
+En Javascript, faire en sorte de récupérer, en cliquant sur un bouton, la valeur d'un input html et de remplacer les 4 derniers caractères par "#"
+Le résultat est affiché en dessous de l'input.
 ```
 * Après-midi
     * Standup meeting
