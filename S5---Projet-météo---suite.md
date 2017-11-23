@@ -22,7 +22,7 @@ __pause repas plus tôt!!__
 * Après-midi
     * Standup meeting
     * Projet météo -
-    * Morgane/Philippine : RDV école Arvigna
+    * Morgane/Philippine : 16H RDV école Arvigna
 
 
 # Mercredi 29 Novembre 2017
