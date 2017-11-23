@@ -45,8 +45,12 @@
 
 #### Kata :
 ```
-En Javascript, faire en sorte de récupérer, en cliquant sur un bouton, la valeur d'un input html et de remplacer les 4 derniers caractères par "#"
+En cliquant sur un bouton faire en sorte de récupérer
+la valeur d'un input html et de remplacer les 4 derniers 
+caractères par "#".
+
 Le résultat est affiché en dessous de l'input.
+Javascript est utilisé.
 ```
 * Après-midi
     * Standup meeting
