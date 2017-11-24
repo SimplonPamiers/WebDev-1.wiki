@@ -69,5 +69,6 @@ Javascript est utilisé.
 
 * Après-midi
     * Standup meeting
+    * Zen attitude
     * Retour sur la semaine
     * Projet météo - suite
