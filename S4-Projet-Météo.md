@@ -56,7 +56,8 @@ Javascript est utilisé.
 ```
 * Après-midi
     * Standup meeting
-    * Projet météo - suite
+    * Analyse d'un problème de travail de groupe
+    * Projet météo - Mise en place du fonctionnement du groupe de travail
 
 
 # Vendredi 24 Novembre 2017
@@ -64,8 +65,9 @@ Javascript est utilisé.
 * Matin
     * Veille: Le cahier des charges
     * Présentation - 2 personnes
-    * Revue de code
+    * Projet météo - suite
 
 * Après-midi
     * Standup meeting
+    * Retour sur la semaine
     * Projet météo - suite
