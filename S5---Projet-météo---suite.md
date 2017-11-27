@@ -34,6 +34,7 @@
 * Après-midi
     * Standup meeting
     * Projet météo -
+    * 14h30 à 16h : HOC en live sur Youtube
 
     
 # Jeudi 30 Novembre 2017
