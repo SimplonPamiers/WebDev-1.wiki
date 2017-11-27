@@ -1,0 +1,56 @@
+# Lundi 04 Décembre 2017
+
+* Matin
+    * Veille: Les domaines d'application des différents formats de fichiers et l'encodage 
+    * Distribution des nouvelles veilles
+    * Projet météo - 
+
+__Pause repas à 12:00!__
+
+* Après-midi
+    * Standup meeting
+    * 13:35 - Intervention HOC à Arvigna pour: nb d'apprenants à définir suite réunion du 28 novembre
+
+
+# Mardi 05 décembre 2017
+
+* Matin
+    * Veille: le cycle de l'apprentissage
+    * Projet météo - 
+
+* Après-midi
+    * Standup meeting
+    * Projet météo -
+
+
+# Mercredi 06 décembre 2017
+
+* Matin
+    * Veille: le responsive
+    * Live coding 
+    
+
+* Après-midi
+    * Standup meeting
+    * Projet météo -
+
+    
+# Jeudi 07 décembre 2017
+
+* Matin
+    * Veille: Javascript
+    * Kata
+
+* Après-midi
+    * Standup meeting
+    
+# Vendredi 08 décembre 2017
+
+* Matin
+    * Veille: A définir
+    * Projet météo
+
+
+* Après-midi
+    * Standup meeting
+    * Projet météo - suite
