@@ -19,6 +19,7 @@
 
 * Après-midi
     * Standup meeting
+    * Stage: vos questions
     * Projet météo -
     * Morgane/Philippine : 16H RDV école Arvigna
 
