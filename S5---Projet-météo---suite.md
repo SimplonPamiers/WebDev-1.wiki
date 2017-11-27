@@ -53,6 +53,7 @@ __Rendu: Vidéo web dév__
 
 * Matin
     * Veille: Faire une présentation et l'animer
+    * Projet météo
 
 
 * Après-midi
