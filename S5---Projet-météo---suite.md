@@ -41,7 +41,7 @@
 # Jeudi 30 Novembre 2017
 
 * Matin
-    * Veille: Impact écologique du numérique
+    * Veille: Impact écologique du numérique + UX/UI
     * Masterclass @Jerome - Github
 
 * Après-midi
