@@ -42,7 +42,7 @@
 
 * Matin
     * Veille: Impact écologique du numérique
-    * Randoori
+    * Masterclass @Jerome - Github
 
 * Après-midi
     * Standup meeting
