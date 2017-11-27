@@ -45,7 +45,7 @@ __Pause repas à 12:00!__
     * Standup meeting
     
 # Vendredi 08 décembre 2017
-
+__Victor Godinho__
 * Matin
     * Veille: A définir
     * Projet météo
