@@ -5,11 +5,9 @@
     * Présentation - 2 personnes
     * Projet météo - 
 
-__pause repas plus tôt!!__
-
 * Après-midi
     * Standup meeting
-    * Intervention HOC @ Clara Devanz 13h/15H
+    * Intervention HOC @ Clara Devanz 13h/15H __annulé__
 
 
 # Mardi 28 Novembre 2017
