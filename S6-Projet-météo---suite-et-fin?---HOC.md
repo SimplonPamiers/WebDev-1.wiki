@@ -43,6 +43,7 @@ __Pause repas à 12:00!__
 
 * Après-midi
     * Standup meeting
+    * Présentation cahier des charges d'une base de données
     
 # Vendredi 08 décembre 2017
 __Victor Godinho__
