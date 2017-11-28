@@ -32,7 +32,8 @@ __Pause repas à 12:00!__
 
 * Après-midi
     * Standup meeting
-    * Projet météo -
+    * Projet météo - Restitution
+    * Sprint review/retrospective
 
     
 # Jeudi 07 décembre 2017
