@@ -43,7 +43,7 @@ __Pause repas à 12:00!__
 
 * Après-midi
     * Standup meeting
-    * P5: Présentation cahier des charges d'une base de données
+    * Projet#5: Présentation cahier des charges d'une base de données
 
 __rendu cahier des charges aux formateurs__
     
