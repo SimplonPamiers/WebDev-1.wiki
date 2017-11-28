@@ -43,7 +43,9 @@ __Pause repas à 12:00!__
 
 * Après-midi
     * Standup meeting
-    * Présentation cahier des charges d'une base de données
+    * P5: Présentation cahier des charges d'une base de données
+
+__rendu cahier des charges aux formateurs__
     
 # Vendredi 08 décembre 2017
 __Victor Godinho__
