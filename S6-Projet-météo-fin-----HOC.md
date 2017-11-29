@@ -10,7 +10,7 @@ __Pause repas à 12:00!__
 * Après-midi
     * Standup meeting
     * 13:35/13:40 - Intervention HOC à Arvigna - 8 personnes/23 élèves
-__ Johanna - Pierre Loïc - Julien - Philippe - Philippine - Nicolas - Vincent - Mehdi__
+__Johanna - Pierre Loïc - Julien - Philippe - Philippine - Nicolas - Vincent - Mehdi__
 
 
 # Mardi 05 décembre 2017
