@@ -54,9 +54,9 @@ __rendu cahier des charges aux formateurs__
 __Victor Godinho__
 * Matin
     * Veille: A définir
-    * Projet météo
+    * 
 
 
 * Après-midi
     * Standup meeting
-    * Projet météo - suite
+    * Point formation 
