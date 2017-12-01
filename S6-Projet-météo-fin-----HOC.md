@@ -29,6 +29,7 @@ __Johanna - Pierre Loïc - Julien - Philippe - Philippine - Nicolas - Vincent - 
 
 * Matin
     * Veille: le responsive
+    * RDV école Lestang 10h: Morgane + ?
     * Live coding 
     
 
