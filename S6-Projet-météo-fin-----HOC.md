@@ -3,7 +3,7 @@
 * Matin
     * Veille: Les domaines d'application des différents formats de fichiers et l'encodage 
     * Distribution des nouvelles veilles
-    * Projet météo - 
+    * Projet météo / prépa atelier HOC
 
 __Pause repas à 12:00!__
 
