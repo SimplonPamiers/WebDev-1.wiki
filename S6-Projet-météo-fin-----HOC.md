@@ -47,6 +47,7 @@ __Johanna - Pierre Loïc - Julien - Philippe - Philippine - Nicolas - Vincent - 
 
 * Après-midi
     * Standup meeting
+    * HOC La Tour du Crieu - 29 écoliers = 10 intervenants
     * Projet#5: Présentation cahier des charges d'une base de données
 
 __rendu cahier des charges aux formateurs__
@@ -54,7 +55,7 @@ __rendu cahier des charges aux formateurs__
 # Vendredi 08 décembre 2017
 __Victor Godinho__
 * Matin
-    * Veille: A définir
+    * Veille: Use case vs User stories
     * 
 
 
