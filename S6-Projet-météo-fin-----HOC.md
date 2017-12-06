@@ -58,6 +58,8 @@ Ainsi si n = 5, la fonction doit retourner =>
 8
 ```
 
+https://www.franceculture.fr/emissions/la-methode-scientifique/fibonacci-une-suite-qui-vaut-de-lor
+
 * Après-midi
     * Standup meeting
     * HOC La Tour du Crieu - 29 écoliers = 10 intervenants
