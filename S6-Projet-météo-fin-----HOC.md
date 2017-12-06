@@ -45,6 +45,19 @@ __Johanna - Pierre Loïc - Julien - Lukas - Philippine - Nicolas - Vincent - Meh
     * Veille: Javascript
     * Kata
 
+#### Kata :
+```
+Ecrire une fonction fibonacci qui prend en argument n.
+Ainsi si n = 5, la fonction doit retourner => 
+0
+1
+1
+2
+3
+5
+8
+```
+
 * Après-midi
     * Standup meeting
     * HOC La Tour du Crieu - 29 écoliers = 10 intervenants
