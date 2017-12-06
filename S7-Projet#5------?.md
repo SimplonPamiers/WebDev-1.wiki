@@ -21,6 +21,8 @@ __Prévisionnel/ Lukas, Thomas, Denis, Damien, Johanna, Julien, Pierre Loïc, Vi
     * Standup meeting
     * __14:15 --> 16:30 HOC Ecole Lestang, Pamiers__
 
+__Prévsionnel/ Marjorie, Philippe, Mikaël, Philippine, Nicolas, Mehdi, Loraine /Prévisionnel__
+
 
 # Mercredi 13 décembre 2017
 
