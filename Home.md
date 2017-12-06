@@ -7,7 +7,7 @@ Vous trouverez toutes les informations utiles sur l'organisation de la formation
 * Le stage : 14 mai 2018 au 20 juillet 2018
 * La certif : mi-novembre 2018 (les dates précises seront communiquées ultérieurement)
 * Les projets pédagogiques:
-    * 13 janvier au 2 février 2018
+    * 15 janvier au 2 février 2018
     * 5 au 16 mars 2018
     * 16 au 27 avril 2018
 * Les vacances:
