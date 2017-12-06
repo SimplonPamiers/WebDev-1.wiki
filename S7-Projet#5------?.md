@@ -15,7 +15,7 @@
     * Veille: Diagramme de classes vs MCD vs schéma entité-association
     * __9:15 --> 11:30 HOC Ecole Lestang, Pamiers__
 
-__Prévisionnel/ Lukas, Thomas, Denis, Damien, Johanna, Julien, Pierre Loïc, Vincent / Prévisionnel__
+__Prévisionnel/ Lukas, Thomas, Denis, Damien, Johanna, Julien, Pierre Loïc, Vincent /Prévisionnel__
 
 * Après-midi
     * Standup meeting
