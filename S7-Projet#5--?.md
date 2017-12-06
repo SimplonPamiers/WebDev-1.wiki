@@ -43,6 +43,8 @@
 * Après-midi
     * Standup meeting
 
+__Soirée Equadex - début: 17h30/18h__
+
     
 # Vendredi 15 décembre 2017
 
