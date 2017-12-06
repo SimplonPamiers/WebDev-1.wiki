@@ -7,7 +7,7 @@
 
 * Après-midi
     * Standup meeting
-    * 
+    * Projet#5 - étapes 5 et 6
 
 
 # Mardi 12 décembre 2017
