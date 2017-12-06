@@ -1,0 +1,56 @@
+# Lundi 11 Décembre 2017
+
+* Matin
+    * Veille: Diagramme d'état vs diagramme d'activité 
+    * 
+    * 
+
+* Après-midi
+    * Standup meeting
+    * 
+
+
+# Mardi 12 décembre 2017
+
+* Matin
+    * Veille: Diagramme de classes vs MCD vs schéma entité-association
+    * __9:15 --> 11:30 HOC Ecole Lestang, Pamiers__
+
+* Après-midi
+    * Standup meeting
+    * __14:15 --> 16:30 HOC Ecole Lestang, Pamiers__
+
+
+# Mercredi 13 décembre 2017
+
+* Matin
+    * Veille: UML
+    * __9:15 --> 11:30 HOC Ecole Lestang, Pamiers__
+    * Live coding 
+    
+
+* Après-midi
+    * Standup meeting
+
+
+    
+# Jeudi 14 décembre 2017
+
+* Matin
+    * Veille: La qualité logicielle et ses bonnes pratiques
+    * Randori
+
+* Après-midi
+    * Standup meeting
+
+    
+# Vendredi 15 décembre 2017
+
+* Matin
+    * Veille: Les règles d'ergonomie d'un site internet
+    * 
+
+
+* Après-midi
+    * Standup meeting
+    * Point formation 
