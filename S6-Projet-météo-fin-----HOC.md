@@ -51,6 +51,7 @@ __Johanna - Pierre Loïc - Julien - Lukas - Philippine - Nicolas - Vincent - Meh
     * Projet#5: Présentation cahier des charges d'une base de données
 
 __Marjorie, Mikaël, Thomas, Philippe, Philippine, Denis, Damien, Nicolas, Loraine, Johanna__
+
 __rendu cahier des charges aux formateurs__
     
 # Vendredi 08 décembre 2017
