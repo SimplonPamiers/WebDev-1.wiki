@@ -63,7 +63,6 @@ https://www.franceculture.fr/emissions/la-methode-scientifique/fibonacci-une-sui
 * Après-midi
     * Standup meeting
     * HOC La Tour du Crieu - 29 écoliers = 10 intervenants
-    * Séance vidéo bis
     * Projet#5: Présentation cahier des charges d'une base de données
 
 __Marjorie, Mikaël, Thomas, Philippe, Philippine, Denis, Damien, Nicolas, Loraine, Johanna__
@@ -74,8 +73,8 @@ __rendu cahier des charges aux formateurs__
 __Victor Godinho__
 * Matin
     * Veille: Use case vs User stories
+    * Séance vidéo bis
     * Projet#4 - Météo
-
 
 * Après-midi
     * Standup meeting
