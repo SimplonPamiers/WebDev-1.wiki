@@ -74,7 +74,7 @@ __rendu cahier des charges aux formateurs__
 __Victor Godinho__
 * Matin
     * Veille: Use case vs User stories
-    * Projet#5 - Etapes 3 et 4...
+    * Projet#4 - Météo
 
 
 * Après-midi
