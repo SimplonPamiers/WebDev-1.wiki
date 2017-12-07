@@ -42,7 +42,7 @@ __Johanna - Pierre Loïc - Julien - Lukas - Philippine - Nicolas - Vincent - Meh
 # Jeudi 07 décembre 2017
 
 * Matin
-    * Veille: Javascript
+    * Veille: Javascript + Lukas bis
     * Kata
 
 #### Kata :
