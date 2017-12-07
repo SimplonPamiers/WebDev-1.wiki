@@ -79,4 +79,5 @@ __Victor Godinho__
 
 * Après-midi
     * Standup meeting
+    * Projet#4: Météo
     * Point formation 
