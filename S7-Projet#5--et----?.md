@@ -2,6 +2,7 @@
 
 * Matin
     * Veille: Diagramme d'état vs diagramme d'activité 
+    * Retour sur la formation - 4 points
     * Projet#4 - météo
 
 * Après-midi
