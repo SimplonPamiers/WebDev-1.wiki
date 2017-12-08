@@ -2,7 +2,7 @@
 
 * Matin
     * Veille: Diagramme d'état vs diagramme d'activité 
-    *  
+    * Projet#4 - météo
 
 * Après-midi
     * Standup meeting
