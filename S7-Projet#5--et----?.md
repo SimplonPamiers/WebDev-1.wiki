@@ -40,7 +40,7 @@ __Prévsionnel/ Marjorie, Philippe, Mikaël, Philippine, Nicolas, Mehdi, Loraine
 # Jeudi 14 décembre 2017
 
 * Matin
-    * Veille: La qualité logicielle et ses bonnes pratiques
+    * Veille: La qualité logicielle et ses bonnes pratiques + Responsive bis
     * Randori
 
 * Après-midi
