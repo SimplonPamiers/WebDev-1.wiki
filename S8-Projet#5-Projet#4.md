@@ -35,7 +35,7 @@ __Marjorie, Philippe, Mikaël, Philippine, Nicolas, Mehdi, Loraine__
     * __9:15 --> 11:30 HOC Ecole Lestang, Pamiers__
     * Live coding 
  
-__Philippine, Johanna, Thomas, Philippe, Pierre-Loïc, Vincent, Mickaël, Lorraine__   
+__Philippine, Johanna, Thomas, Philippe, Pierre-Loïc, Vincent, Mikaël, Loraine__   
 
 * Après-midi
     * Standup meeting
