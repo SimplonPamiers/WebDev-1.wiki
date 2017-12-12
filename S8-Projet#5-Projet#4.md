@@ -34,7 +34,8 @@ __Marjorie, Philippe, Mikaël, Philippine, Nicolas, Mehdi, Loraine__
     * Projet#4 - météo
     * __9:15 --> 11:30 HOC Ecole Lestang, Pamiers__
     * Live coding 
-    
+ 
+__Philippine, Johanna, Thomas, Philippe, Pierre-Loïc, Vincent, Mickaël, Lorraine__   
 
 * Après-midi
     * Standup meeting
