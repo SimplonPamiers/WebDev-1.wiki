@@ -6,7 +6,7 @@
 
 * Après-midi
     * Standup meeting
-    * Projet#5 - Finirr le MCD et le présenter au PDG
+    * Projet#5 - Finir le MCD et le présenter au PDG
 
 
 # Mardi 19 décembre 2017
