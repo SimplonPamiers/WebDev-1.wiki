@@ -1,68 +1,58 @@
-# Lundi 11 Décembre 2017
+# Lundi 18 Décembre 2017
 
 * Matin
-    * Veille: Diagramme d'état vs diagramme d'activité 
-    * Retour sur la formation - 4 points
+    * Veille: Les tâches du maquettage et les critères de performance
     * Projet#4 - météo
 
 * Après-midi
     * Standup meeting
-    * Projet#5 - étapes 3 et 4
+    * Projet#5 - Finirr le MCD et le présenter au PDG
 
 
-# Mardi 12 décembre 2017
-__Victor --> entretien individuel__
+# Mardi 19 décembre 2017
 * Matin
-    * Veille: Diagramme de classes vs MCD vs schéma entité-association
+    * Veille: Les différents formalismes de la modélisation de données
     * Projet#4 - météo
-    * __9:15 --> 11:30 HOC Ecole Lestang, Pamiers__
-
-__Lukas, Thomas, Denis, Damien, Johanna, Julien, Pierre Loïc, Vincent__
 
 * Après-midi
     * Standup meeting    
     * Projet#4 - météo
-    * __14:15 --> 16:30 HOC Ecole Lestang, Pamiers__
-
-__Marjorie, Philippe, Mikaël, Philippine, Nicolas, Mehdi, Loraine__
 
 
-# Mercredi 13 décembre 2017
+# Mercredi 20 décembre 2017
+__MasterClass algo @Léo, Nassim, Mickael et Julien__
 
 * Matin
-    * Veille: UML
-    * Projet#4 - météo
-    * __9:15 --> 11:30 HOC Ecole Lestang, Pamiers__
-    * Live coding 
+    * Veille: Merise
+    * MasterClass
     
 
 * Après-midi
     * Standup meeting
-    * Projet#4 - météo
+    * MasterClass
 
 
     
-# Jeudi 14 décembre 2017
+# Jeudi 21 décembre 2017
 
 * Matin
-    * Veille: La qualité logicielle et ses bonnes pratiques + Responsive bis
+    * Veille: Construire un schéma entité-association et physique des données (avec les critères de performance)
     * Randori
 
 * Après-midi
     * Standup meeting
     * Projet#4 - météo
 
-__Soirée Equadex - début: 17h30/18h__
 
     
-# Vendredi 15 décembre 2017
+# Vendredi 22 décembre 2017
+__repas Noël__
 
 * Matin
-    * Veille: Les règles d'ergonomie d'un site internet
-    * Projet#4 - météo
+    * Veille: Les composants de l'interface utilisateur et leurs interactions
+    * Point formation - 4 points
+    * 11h - Franck Jubin 
 
 
 * Après-midi
-    * Standup meeting
-    * Point formation
-    * Projet#4 - météo
+    * Détente
