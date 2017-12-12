@@ -37,7 +37,7 @@ __MasterClass algo @Léo, Nassim, Mickael et Julien__
 
 * Matin
     * Veille: Construire un schéma entité-association et physique des données (avec les critères de performance)
-    * Randori
+    * Projet#4 - météo (si pas fini, sinon, kata)
 
 * Après-midi
     * Standup meeting
