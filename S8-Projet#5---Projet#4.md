@@ -41,7 +41,7 @@ __MasterClass algo @Léo, Nassim, Mickael et Julien__
 
 * Après-midi
     * Standup meeting
-    * Projet#4 - météo
+    * Projet#4 - Restitution avec Equadex?? 
 
 
     
