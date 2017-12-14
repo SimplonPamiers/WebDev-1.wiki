@@ -47,7 +47,7 @@ __Philippine, Johanna, Thomas, Philippe, Pierre-Loïc, Vincent, Mikaël, Loraine
 
 * Matin
     * Veille: La qualité logicielle et ses bonnes pratiques + Responsive bis
-    * Randori
+    * Projet#4 - météo
 
 * Après-midi
     * Standup meeting
@@ -57,7 +57,6 @@ __Soirée Equadex - début: 17h30/18h__
 
     
 # Vendredi 15 décembre 2017
-__Victor --> entretien individuel__
 
 * Matin
     * Veille: Les règles d'ergonomie d'un site internet
