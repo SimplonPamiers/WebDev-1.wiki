@@ -10,6 +10,8 @@
 
 
 # Mardi 19 décembre 2017
+__Victor --> entretien individuel__
+
 * Matin
     * Veille: Les différents formalismes de la modélisation de données + Use Case et User stories bis
     * Projet#4 - météo
