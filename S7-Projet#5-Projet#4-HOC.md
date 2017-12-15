@@ -65,5 +65,6 @@ __Soirée Equadex - début: 17h30/18h__
 
 * Après-midi
     * Standup meeting
+    * Moment Zen
     * Point formation
     * Projet#4 - météo
