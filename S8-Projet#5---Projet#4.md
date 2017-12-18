@@ -25,7 +25,7 @@ __Victor --> entretien individuel__
 __MasterClass algo @Léo, Nassim, Mickael et Julien__
 
 * Matin
-    * Veille: Merise
+    * Veille: Merise --> décalée au jeudi
     * MasterClass
     
 
