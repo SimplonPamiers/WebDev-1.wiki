@@ -10,8 +10,7 @@ __Journée off__
 
 * Matin
     * Veille: Concept de la programmation objet
-    * Point évaluation à venir
-    * Live coding 
+    * Point évaluation à venir / mise en place des critères de performance
     
 
 * Après-midi
