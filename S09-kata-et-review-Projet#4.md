@@ -36,7 +36,7 @@ __Journée off__
 
 
 * Matin
-    * Veille: NoSQL vs SGBD-r
+    * Veille: NoSQL vs SGBD-r + Formalisme bis
     * Kata - Roman number (suite)
 
 
