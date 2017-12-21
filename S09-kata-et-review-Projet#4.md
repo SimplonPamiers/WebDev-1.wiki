@@ -16,6 +16,7 @@ __Journée off__
 
 * Après-midi
     * Standup meeting
+    * L'hebdo de Lukas
     * REX Projet#4 - ou finalisation ultime ?
 
 
