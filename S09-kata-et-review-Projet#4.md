@@ -10,7 +10,7 @@ __Journée off__
 
 
 * Matin
-    * Veille: 
+    * Veille: Les éléments constituants une base de données et son environnement
     * Live coding : fin de la calculette???
     
 
@@ -23,7 +23,7 @@ __Journée off__
 # Jeudi 28 décembre 2017
 
 * Matin
-    * Veille: 
+    * Veille: Le langage orienté objet
     * Randori - Roman number
 
 * Après-midi
@@ -36,7 +36,7 @@ __Journée off__
 
 
 * Matin
-    * Veille: 
+    * Veille: NoSQL vs SGBD-r
     * Kata - Roman number (suite)
 
 
