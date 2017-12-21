@@ -9,7 +9,7 @@ __Journée off__
 # Mercredi 03 janvier 2018
 
 * Matin
-    * Veille: 
+    * Veille: Concept de la programmation objet
     * Point évaluation à venir
     * Live coding 
     
