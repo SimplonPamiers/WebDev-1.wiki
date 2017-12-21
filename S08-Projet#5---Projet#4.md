@@ -52,7 +52,7 @@ __repas Noël__
 
 * Matin
     * Veille: Les composants de l'interface utilisateur et leurs interactions
-    * Point formation - 4 points
+    * _10h-12h - Revue de code avec Mathieu Busolin_
     * 11h - Franck Jubin 
 
 
