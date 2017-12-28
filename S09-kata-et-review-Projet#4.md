@@ -27,6 +27,18 @@ __Journée off__
     * Veille: Le langage orienté objet
     * Randori - Roman number
 
+#### Randori :
+```
+en PHP, créer une fonction rosette() qui prend comme argument un chiffre romain et qui retourne sa valeur en nombre entier. Il n'est pas nécessaire de valider la forme du chiffre romain.
+
+Exemples : 
+ MCMX doit retourner 1910
+ MMVIII doit retourner 2008
+ MDCLXVI doit retourner 1666
+
+(Pensez à travailler avec un algorithme !)
+```
+
 * Après-midi
     * Standup meeting
     * REX Projet#4 
