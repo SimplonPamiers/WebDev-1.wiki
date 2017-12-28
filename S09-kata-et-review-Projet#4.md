@@ -29,7 +29,9 @@ __Journée off__
 
 #### Randori :
 ```
-en PHP, créer une fonction rosette() qui prend comme argument un chiffre romain et qui retourne sa valeur en nombre entier. Il n'est pas nécessaire de valider la forme du chiffre romain.
+En PHP, créer une fonction rosette() qui prend comme argument 
+un chiffre romain et qui retourne sa valeur en nombre entier. 
+Il n'est pas nécessaire de valider la forme du chiffre romain.
 
 Exemples : 
  MCMX doit retourner 1910
