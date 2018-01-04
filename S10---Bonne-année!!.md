@@ -38,7 +38,7 @@ __Rendu__
 
 
 * Matin
-    * Veille: Les médiaqueries + recueillir des informations sur une entreprise et un interlocuteur pour préparer un entretien
+    * Veille: Les médiaqueries 
     * Review du projet Météo
 
 
