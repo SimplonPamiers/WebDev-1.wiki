@@ -51,11 +51,11 @@ __Journée CV @Victor + intervention Equadex__
 
 * Matin
     * Veille: La propriété intellectuelle, droit d'auteur et utilisation, copyright, base de données....
-    * Review du projet Météo
+    *
 
 
 * Après-midi
     * Standup meeting
     * Zen attitude
     * Point formation - 4 points
-    * Review du projet Météo
+    * 
