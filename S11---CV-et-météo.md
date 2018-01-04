@@ -1,6 +1,6 @@
 # Lundi 08 janvier 2018
 * Matin
-    * Veille: Organiser son travail personnel
+    * Veille: Organiser son travail personnel + recueillir des informations sur une entreprise et un interlocuteur pour préparer un entretien
     * Point évaluation à venir / mise en place des critères de performance
     
 
