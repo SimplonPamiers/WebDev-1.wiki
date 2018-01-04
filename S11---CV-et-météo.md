@@ -34,7 +34,7 @@
 
     
 # Jeudi 11 janvier 2018
-__Journée CV @Victor + intervention Equadex__
+__Présentation projet - Nature Midi-Pyrénées @Lucienne et Marie__
 
 * Matin
     * Veille: La documentation logicielle et les commentaires
