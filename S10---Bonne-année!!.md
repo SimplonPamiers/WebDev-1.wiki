@@ -15,7 +15,7 @@ __Journée off__
 
 * Après-midi
     * Standup meeting
-    * 
+    * Révision C1
 
 
     
@@ -25,10 +25,10 @@ __Journée CV @Victor + intervention Equadex__
 * Matin
     * Veille: Le CV
     * Atelier CV
+    * Evaluation CV
 
 * Après-midi
-    * Standup meeting
-    * Suite Atelier CV
+    * Evaluation CV
     * __15:30 - Intervention Equadex (Anthony et Franck)__
 
 __Rendu__
@@ -38,12 +38,12 @@ __Rendu__
 
 
 * Matin
-    * Veille: 
-    * 
+    * Veille: Les médiaqueries + recueillir des informations sur une entreprise et un interlocuteur pour préparer un entretien
+    * Review du projet Météo
 
 
 * Après-midi
     * Standup meeting
     * Zen attitude
     * Point formation - 4 points
-    * 
+    * Review du projet Météo
