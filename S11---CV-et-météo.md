@@ -21,6 +21,7 @@
 
 
 # Mercredi 10 janvier 2018
+__10h CFPPA Ariège__
 
 * Matin
     * Veille: Les bonnes pratiques du code (règle, norme de codage)
@@ -34,12 +35,12 @@
 
     
 # Jeudi 11 janvier 2018
-__Présentation projet - Nature Midi-Pyrénées @Lucienne et Marie__
+__11h Présentation projet - Nature Midi-Pyrénées @Lucienne et Marie__
 
 * Matin
     * Veille: La documentation logicielle et les commentaires
     * 
-    * 
+    * Présentation projet - Nature Midi-Pyrénées
 
 * Après-midi
     * Standup meeting
