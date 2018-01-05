@@ -49,6 +49,7 @@ __11h Présentation projet - Nature Midi-Pyrénées @Lucienne et Marie__
 
     
 # Vendredi 12 janvier 2018
+__Présentation projet Equadex__
 
 
 * Matin
@@ -59,5 +60,5 @@ __11h Présentation projet - Nature Midi-Pyrénées @Lucienne et Marie__
 * Après-midi
     * Standup meeting
     * Zen attitude
+    * 14:30 - Equadex
     * Point formation - 4 points
-    * 
