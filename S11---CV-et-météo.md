@@ -10,6 +10,7 @@
 
 
 # Mardi 09 janvier 2018
+__10h CFPPA Ariège__
 * Matin
     * Veille: Les CMS, cas de Wordpress
     * 
@@ -21,7 +22,7 @@
 
 
 # Mercredi 10 janvier 2018
-__10h CFPPA Ariège__
+__11h Présentation projet Amourd'ail__
 
 * Matin
     * Veille: Les bonnes pratiques du code (règle, norme de codage)
