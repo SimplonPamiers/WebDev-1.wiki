@@ -13,7 +13,8 @@
 __10h CFPPA Ariège__
 * Matin
     * Veille: Les CMS, cas de Wordpress
-    * Meteo
+    * 10h CFPPA
+    * Suite Evaluation C1
     
 
 * Après-midi
