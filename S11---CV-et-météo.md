@@ -6,19 +6,19 @@
 
 * Après-midi
     * Standup meeting
-    * Suite Evaluation C1
+    * Meteo
 
 
 # Mardi 09 janvier 2018
 __10h CFPPA Ariège__
 * Matin
     * Veille: Les CMS, cas de Wordpress
-    * 
+    * Meteo
     
 
 * Après-midi
     * Standup meeting
-    * 
+    * Suite Evaluation C1
 
 
 # Mercredi 10 janvier 2018
