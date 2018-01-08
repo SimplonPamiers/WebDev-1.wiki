@@ -1,4 +1,4 @@
-# Répartition des projets#
+# Répartition des projets
 
 Projet Amour d'ail
 - Loraine
