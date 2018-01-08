@@ -24,3 +24,6 @@ Projet CEN
 - Marjorie
 - Vincent
 - Denis
+
+# Organisation
+Le contenu des projets pédagogiques sera fourni sur le drive Simplon Pamiers
