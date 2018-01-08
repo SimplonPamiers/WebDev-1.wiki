@@ -27,12 +27,14 @@ __11h Présentation projet Amourd'ail__
 
 * Matin
     * Veille: Les bonnes pratiques du code (règle, norme de codage)
-    * 
+    * Suite Evaluation C1
+    * 11h Présentation projey Amourd'ail
+    * Suite Evaluation C1
     
 
 * Après-midi
     * Standup meeting
-    * 
+    * Suite Evaluation C1
 
 
     
@@ -41,12 +43,13 @@ __11h Présentation projet - Nature Midi-Pyrénées @Lucienne et Marie__
 
 * Matin
     * Veille: La documentation logicielle et les commentaires
-    * 
-    * Présentation projet - Nature Midi-Pyrénées
+    * Suite Evaluation C1
+    * 11h Présentation projet - Nature Midi-Pyrénées
+    * Suite Evaluation C1
 
 * Après-midi
     * Standup meeting
-    * 
+    * Suite Evaluation C1
 
     
 # Vendredi 12 janvier 2018
