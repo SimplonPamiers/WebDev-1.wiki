@@ -28,7 +28,7 @@ __11h Présentation projet Amourd'ail Jacques Heliot__
 * Matin
     * Veille: Les bonnes pratiques du code (règle, norme de codage)
     * Suite Evaluation C1
-    * 11h Présentation projey Amourd'ail
+    * 11h Présentation projet Amourd'ail
     * Suite Evaluation C1
     
 
@@ -53,7 +53,7 @@ __11h Présentation projet - Nature Midi-Pyrénées @Lucienne et Marie__
 
     
 # Vendredi 12 janvier 2018
-__Présentation projet Equadex__
+__14:30 Présentation projet Equadex__
 
 
 * Matin
