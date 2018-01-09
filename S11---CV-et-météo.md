@@ -23,7 +23,7 @@ __10h CFPPA Ariège__
 
 
 # Mercredi 10 janvier 2018
-__11h Présentation projet Amourd'ail__
+__11h Présentation projet Amourd'ail Jacques Heliot__
 
 * Matin
     * Veille: Les bonnes pratiques du code (règle, norme de codage)
