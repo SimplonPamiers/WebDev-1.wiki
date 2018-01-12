@@ -58,7 +58,7 @@ __14:30 Présentation projet Equadex__
 
 * Matin
     * Veille: La propriété intellectuelle, droit d'auteur et utilisation, copyright, base de données....
-    *
+    * Je retouche mon CV 
 
 
 * Après-midi
