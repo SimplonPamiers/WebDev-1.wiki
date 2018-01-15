@@ -14,16 +14,22 @@ __14h30 Présentation du projet pédagogique CEN @Laurent Pontcharrraud__
 * Matin
     * Veille décalée après la présentation: Gérer les erreurs et les exceptions
 
+* Après-midi
+    * Standup meeting
+
 # Mercredi 17 janvier 2018
 * Matin
     * Veille: Animer une réunion de travail
 
+* Après-midi
+    * Standup meeting
     
 # Jeudi 18 janvier 2018
 * Matin
     * Veille: Hashage, cryptage et failles de sécurité
 
-
+* Après-midi
+    * Standup meeting
     
 # Vendredi 19 janvier 2018
 * Matin
