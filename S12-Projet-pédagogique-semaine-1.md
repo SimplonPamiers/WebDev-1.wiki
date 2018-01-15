@@ -5,6 +5,9 @@ Les veilles sont maintenues
 * Matin
     * Veille: Les cookies et les traceurs
 
+*Après-midi
+    * Standup meeting
+
 # Mardi 16 janvier 2018
 __14h Présentation du projet CEPS Ariège @Franck Buisson__
 __14h30 Présentation du projet pédagogique CEN @Laurent Pontcharrraud__
