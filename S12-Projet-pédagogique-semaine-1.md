@@ -5,7 +5,7 @@ Les veilles sont maintenues
 * Matin
     * Veille: Les cookies et les traceurs
 
-*Après-midi
+* Après-midi
     * Standup meeting
 
 # Mardi 16 janvier 2018
