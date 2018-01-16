@@ -18,6 +18,7 @@ __14h30 Présentation du projet pédagogique CEN @Laurent Pontcharrraud__
     * Standup meeting
 
 # Mercredi 17 janvier 2018
+__18h Atelier algo @Fab Lab Pamiers__
 * Matin
     * Veille: Animer une réunion de travail
 
