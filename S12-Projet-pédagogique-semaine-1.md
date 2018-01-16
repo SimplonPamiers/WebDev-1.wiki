@@ -12,7 +12,7 @@ Les veilles sont maintenues
 __14h Présentation du projet CEPS Ariège @Franck Buisson__
 __14h30 Présentation du projet pédagogique CEN @Laurent Pontcharrraud__
 * Matin
-    * Veille décalée après la présentation: Gérer les erreurs et les exceptions
+    * Veille: Gérer les erreurs et les exceptions
 
 * Après-midi
     * Standup meeting
