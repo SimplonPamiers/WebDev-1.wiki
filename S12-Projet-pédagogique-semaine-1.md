@@ -10,6 +10,7 @@ Les veilles sont maintenues
 
 # Mardi 16 janvier 2018
 __14h Présentation du projet CEPS Ariège @Franck Buisson__
+
 __14h30 Présentation du projet pédagogique CEN @Laurent Pontcharrraud__
 * Matin
     * Veille: Gérer les erreurs et les exceptions
