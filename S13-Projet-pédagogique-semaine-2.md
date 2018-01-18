@@ -11,15 +11,15 @@ Les veilles sont maintenues
 
 # Mercredi 24 janvier 2018
 * Matin
-    * Veille: 
+    * Veille: Les chapeaux de bono
     
 # Jeudi 25 janvier 2018
 * Matin
-    * Veille: 
+    * Veille: Pitcher son projet
     
 # Vendredi 26 janvier 2018
 * Matin
-    * Veille: 
+    * Veille: Règles d'accessibilité des contenus web du type WCAG
 
 * Après-midi: Sprint review
 
