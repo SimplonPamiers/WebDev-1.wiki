@@ -10,7 +10,7 @@ Les veilles sont maintenues
 
 # Mardi 30 janvier 2018
 * Matin
-    * Veille: ?
+    * Veille: Les moyens de paiement en ligne
 
 * Après-midi
     * Standup meeting
@@ -31,7 +31,7 @@ Les veilles sont maintenues
     
 # Vendredi 02 février 2018
 * Matin
-    * Veille: Les tests unitaires
+    * Veille: Les applications multilingues
 
-* Après-midi: Les applications multilingues
+* Après-midi: Sprint review
 
