@@ -7,7 +7,7 @@ Les veilles sont maintenues
 
 # Mardi 23 janvier 2018
 * Matin
-    * Veille: ACID et CRUD/SCRUD
+    * Veille: ACID et CRUD/SCRUD + Gérer les erreurs et les exceptions v2
 
 # Mercredi 24 janvier 2018
 * Matin
