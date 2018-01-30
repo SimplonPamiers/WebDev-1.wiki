@@ -1,4 +1,4 @@
-Toute la semaine est consacrée aux projets pédagogique.
+Toute la semaine est consacrée aux projets pédagogiques.
 Les veilles sont maintenues
 
 # Lundi 15 janvier 2018
