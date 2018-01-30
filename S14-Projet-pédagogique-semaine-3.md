@@ -1,9 +1,9 @@
-Toute la semaine est consacrée aux projets pédagogique.
+Toute la semaine est consacrée aux projets pédagogiques.
 Les veilles sont maintenues
 
 # Lundi 29 janvier 2018
 * Matin
-    * Veille: Les ORM
+    * Veille: Les ORM --> reporté au 16 février
 
 * Après-midi
     * Standup meeting
@@ -17,7 +17,7 @@ Les veilles sont maintenues
 
 # Mercredi 31 janvier 2018
 * Matin
-    * Veille: Les services web
+    * Veille: Les services web --> reporté au 17 février
 
 * Après-midi
     * Standup meeting
