@@ -1,6 +1,6 @@
 # Lundi 05 février 2018
 * Matin
-    * Veille: 
+    * Veille: Les normes réseaux liées au développement mobile
     * Point sur les projets
     
 
@@ -11,7 +11,7 @@
 
 # Mardi 06 février 2018
 * Matin
-    * Veille: 
+    * Veille: Architecture pour les applications de mobilité numérique
     * Projet météo
     
 
@@ -24,7 +24,7 @@
 __11h Pitch projet__
 
 * Matin
-    * Veille: 
+    * Veille: SASS
     * 11h Pitch projet
     * 11h30 Restitution des projets
     
@@ -37,7 +37,7 @@ __11h Pitch projet__
     
 # Jeudi 08 février 2018
 * Matin
-    * Veille: 
+    * Veille: JQuery
     * Randori
 
 * Après-midi
@@ -47,7 +47,7 @@ __11h Pitch projet__
     
 # Vendredi 09 février 2018
 * Matin
-    * Veille: 
+    * Veille: Node JS
     * Je retouche mon CV 
 
 
