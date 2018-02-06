@@ -11,7 +11,7 @@
 
 # Mardi 06 février 2018
 * Matin
-    * Veille: Architecture pour les applications de mobilité numérique
+    * Veille: Architecture pour les applications de mobilité numérique + ACID CRUD/SCRUD
     * Projet météo
     
 
