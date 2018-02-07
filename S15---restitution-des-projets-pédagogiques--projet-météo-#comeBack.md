@@ -38,7 +38,14 @@ __11h Pitch projet__
 # Jeudi 08 février 2018
 * Matin
     * Veille: JQuery
-    * Randori
+    * Kata/Exercice JQuery
+Créer une page internet où un input et un bouton de validation sont présents. En tant qu'utilisateur, j'ai droit à trois essais pour trouver un chiffre généré automatiquement et aléatoirement entre 1 et 10.
+- Si je ne trouve pas, un message apparait m'indiquant si le chiffre généré est plus grand ou plus petit que celui entré précédemment.
+- Au bout de trois essais infructueux, le chiffre généré est affiché avec un message. Un bouton pour rejouer apparait.
+- Si je trouve la bonne réponse, un message de félicitation apparait. Un bouton pour rejouer apparait.
+
+Utilisez JQuery. Vous pouvez utiliser un framework CSS. Parait que les algorithmes, c'est sympa.
+Travail seul ou en binôme.
 
 * Après-midi
     * Standup meeting
