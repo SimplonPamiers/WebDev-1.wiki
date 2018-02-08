@@ -1,5 +1,5 @@
 # Lundi 12 février 2018
-__ Intervention TRE @Victor __
+__Intervention TRE @Victor__
 * Matin
     * Veille: 
     * Atelier TRE
