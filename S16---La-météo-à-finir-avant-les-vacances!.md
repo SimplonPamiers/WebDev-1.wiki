@@ -34,7 +34,7 @@ __Intervention TRE @Victor__
 * Après-midi
     * Standup meeting
     * Live coding
-    * Entretien par groupe : déroulé des projets pédago (45 minutes) - 4 groupes
+    * Entretien par groupe : déroulé des projets pédago (1 heure) - 3 groupes
 
 
     
@@ -42,7 +42,7 @@ __Intervention TRE @Victor__
 * Matin
     * Veille: 
     * Kata/Exercice 
-    * Entretien par groupe : déroulé des projets pédago (45 minutes) - 1 groupe
+    * Entretien par groupe : déroulé des projets (1 heure) - 2 groupes
 
 
 * Après-midi
