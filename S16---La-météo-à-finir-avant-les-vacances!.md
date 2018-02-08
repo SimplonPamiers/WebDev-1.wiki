@@ -3,6 +3,7 @@ __Intervention TRE @Victor__
 * Matin
     * Veille: 
     * Atelier TRE
+
     
 
 * Après-midi
@@ -16,6 +17,7 @@ __Intervention TRE @Victor__
     * Projet météo
     
 
+
 * Après-midi
     * Standup meeting
     * Projet météo
@@ -27,6 +29,7 @@ __Intervention TRE @Victor__
     * Veille: 
     * Projet météo
     
+
 
 * Après-midi
     * Standup meeting
@@ -41,6 +44,7 @@ __Intervention TRE @Victor__
     * Kata/Exercice 
     * Entretien par groupe : déroulé des projets pédago (45 minutes) - 1 groupe
 
+
 * Après-midi
     * Standup meeting
     * Projet météo
@@ -50,6 +54,7 @@ __Intervention TRE @Victor__
 * Matin
     * Veille: 
     * Je retouche mon CV 
+
 
 
 * Après-midi
