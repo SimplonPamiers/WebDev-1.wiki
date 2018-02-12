@@ -12,6 +12,7 @@ __Intervention TRE @Victor__
 
 
 # Mardi 13 février 2018
+__Intervention @Emmanuel Nagy__
 * Matin
     * Veille: Symphony
     * Atelier Cyber Sécurité @Emmanuel (2h)
