@@ -1,7 +1,7 @@
 # Lundi 12 février 2018
 __Intervention TRE @Victor__
 * Matin
-    * Veille: 
+    * Veille: REACT
     * Atelier TRE
 
     
@@ -13,20 +13,20 @@ __Intervention TRE @Victor__
 
 # Mardi 13 février 2018
 * Matin
-    * Veille: 
-    * Projet météo
+    * Veille: Symphony
+    * Atelier Cyber Sécurité @Emmanuel (2h)
     
 
 
 * Après-midi
     * Standup meeting
-    * Projet météo
+    * Atelier Cyber Sécurité @Emmanuel (2h)
 
 
 # Mercredi 14 février 2018
 
 * Matin
-    * Veille: 
+    * Veille: Ionic
     * Projet météo
     
 
@@ -40,7 +40,7 @@ __Intervention TRE @Victor__
     
 # Jeudi 15 février 2018
 * Matin
-    * Veille: 
+    * Veille: L'architecture du web et des standardsde son organisation W3C
     * Kata/Exercice 
     * Entretien par groupe : déroulé des projets (1 heure) - 2 groupes
 
@@ -52,7 +52,7 @@ __Intervention TRE @Victor__
     
 # Vendredi 16 février 2018
 * Matin
-    * Veille: 
+    * Veille: Les ORM
     * Je retouche mon CV 
 
 
