@@ -35,15 +35,16 @@ __Intervention @Emmanuel Nagy__
 * Après-midi
     * Standup meeting
     * Projet météo
-    * Entretien par groupe : déroulé des projets pédago (1 heure) - 3 groupes
+    
 
 
     
 # Jeudi 15 février 2018
+    * Entretien par groupe : déroulé des projets pédago (1 heure) - 3 groupes
 * Matin
     * Veille: L'architecture du web et des standardsde son organisation W3C
     * Live coding 
-    * Entretien par groupe : déroulé des projets (1 heure) - 2 groupes
+
 
 
 * Après-midi
@@ -52,6 +53,7 @@ __Intervention @Emmanuel Nagy__
 
     
 # Vendredi 16 février 2018
+* Entretien par groupe : déroulé des projets (1 heure) - 2 groupes
 * Matin
     * Veille: Les ORM
     * Projet météo
