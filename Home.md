@@ -8,8 +8,8 @@ Vous trouverez toutes les informations utiles sur l'organisation de la formation
 * La certif : mi-novembre 2018 (les dates précises seront communiquées ultérieurement)
 * Les projets pédagogiques:
     * 15 janvier au 2 février 2018
-    * 5 au 16 mars 2018
-    * 16 au 27 avril 2018
+    * 26 mars au 13 avril 2018
+    * Dates de la troisième session à confirmer
 * Les vacances:
     * 19 au 23 février 2018 
     * 7 au 11 mai 2018
