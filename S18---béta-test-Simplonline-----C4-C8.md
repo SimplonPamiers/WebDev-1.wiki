@@ -8,7 +8,7 @@ __Entretien individuel__
 
 * Après-midi
     * Standup meeting
-    * 
+    * Animation Responsive @Emmanuel Nagy
 
 
 # Mardi 27 février 2018
@@ -25,7 +25,7 @@ __Entretien individuel__
 
 
 # Mercredi 28 février 2018
-
+__Entretien individuel__
 * Matin
     * Veille: 
     * 
