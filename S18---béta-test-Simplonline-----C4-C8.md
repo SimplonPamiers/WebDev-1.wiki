@@ -2,58 +2,57 @@
 __Entretien individuel__
 * Matin
     * Veille: Las applications multilingues
-    * 
+    * SimplonOnline API OpenWeatherMap
 
     
 
 * Après-midi
     * Standup meeting
-    * Animation Responsive @Emmanuel Nagy
+    * Animation Organiser son travail @Emmanuel Nagy
 
 
 # Mardi 27 février 2018
 __Entretien individuel__
 * Matin
-    * Veille: 
-    * 
+    * Veille: ??
+    * SimplonOnline API OpenWeatherMap
     
 
 
 * Après-midi
     * Standup meeting
-    * 
+    * SimplonOnline API OpenWeatherMap
 
 
 # Mercredi 28 février 2018
 __Entretien individuel__
 * Matin
-    * Veille: 
-    * 
+    * Veille: Json
+    * SimplonOnline API OpenWeatherMap
     
 
 
 * Après-midi
     * Standup meeting
-    * 
-    * 
+    * SimplonOnline API OpenWeatherMap
 
 
     
 # Jeudi 1 mars 2018
 * Matin
-    * Veille: 
-    * Live coding 
+    * Veille: GULP
+    * SimplonOnline API OpenWeatherMap
    
 
 * Après-midi
     * Standup meeting
-    * Kata/Exercice
+    * SimplonOnline API OpenWeatherMap
 
     
 # Vendredi 02 mars 2018
 * Matin
-    * Veille: 
-    * 
+    * Veille: Intelligence artificielle
+    * SimplonOnline API OpenWeatherMap
 
 
 
@@ -61,4 +60,4 @@ __Entretien individuel__
     * Standup meeting
     * Zen attitude
     * Point formation - 4 points
-    * 
+    * SimplonOnline API OpenWeatherMap
