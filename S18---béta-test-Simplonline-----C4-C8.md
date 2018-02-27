@@ -1,7 +1,7 @@
 # Lundi 26 février 2018
 __Entretien individuel__
 * Matin
-    * Veille: Las applications multilingues
+    * Veille: Las applications multilingues - reportée
     * SimplonOnline API OpenWeatherMap
 
     
@@ -14,7 +14,7 @@ __Entretien individuel__
 # Mardi 27 février 2018
 __Entretien individuel__
 * Matin
-    * Veille: ??
+    * Veille: BigData et cloud computing
     * SimplonOnline API OpenWeatherMap
     
 
