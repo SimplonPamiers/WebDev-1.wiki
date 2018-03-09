@@ -1,3 +1,5 @@
+__breaking news!!! A partir de cette semaine nous avons la news de Loraine chaque matin avant ou après la veille!!__
+
 # Lundi 12 mars 2018
 __Entretien individuel__
 * Matin
