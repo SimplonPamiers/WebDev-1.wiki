@@ -36,14 +36,16 @@ __Pause repas de 12h à 13h__
 
     
 # Jeudi 22 mars 2018
+__9:15 - Projet SmartCity @Bernard__ 
+__14h - projet CHIVA__
 * Matin
-    * Veille: kata ...
+    * RDV FabLab
     * Actu Loraine
     * Simplonline C5
 
 
 * Après-midi
-    * Standup meeting
+    * RDV Chiva
     * Simplonline C5
 
     
