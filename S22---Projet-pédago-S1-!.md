@@ -30,6 +30,7 @@
 
 * Après-midi
     * Standup meeting
+    * animation : les personnalités dans un projet
     * Projet pédago
 
     
