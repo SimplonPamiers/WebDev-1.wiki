@@ -22,7 +22,6 @@
 
 
 # Mercredi 11 avril 2018
-__Dernier jour de Charles__
 * Matin
     * Veille: GDPR
     * Actu Loraine
