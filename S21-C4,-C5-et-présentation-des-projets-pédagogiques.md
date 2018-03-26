@@ -51,7 +51,7 @@ __14h - projet CHIVA__
     
 # Vendredi 23 mars 2018
 * Matin
-    * Veille: kata ..
+    * Veille: Le drag and drop
     * Actu Loraine
     * Simplonline C5
     * 11h15 : QCM C5
