@@ -23,7 +23,7 @@
 
 # Mercredi 28 mars 2018
 * Matin
-    * Veille: kata 'collision'
+    * Veille: annulée
     * Actu Loraine
     * Projet pédago
     
@@ -36,7 +36,7 @@
     
 # Jeudi 29 mars 2018
 * Matin
-    * Veille : kata jeu 'de baston' JQuery + démo JSON
+    * Veille : kata jeu 'pierre feuille ciseaux' + démo JSON
     * Actu Loraine
     * Projet pédago
 
@@ -48,7 +48,7 @@
     
 # Vendredi 30 mars 2018
 * Matin
-    * Veille: ?
+    * Veille: kata Pomodoro
     * Actu Loraine
     * Projet pédago
 
