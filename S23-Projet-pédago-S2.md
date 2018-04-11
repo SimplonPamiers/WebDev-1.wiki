@@ -3,7 +3,7 @@ Férié
 
 # Mardi 03 Avril 2018
 * Matin
-    * Veille: kata ?
+    * Veille: kata Chocolat bar
     * Actu Loraine
     * Projet pédago
     
@@ -26,7 +26,7 @@ Férié
     
 # Jeudi 05 avril 2018
 * Matin
-    * Veille : kata ?
+    * Veille : kata Distributeur de glace
     * Actu Loraine
     * Projet pédago
 
@@ -38,7 +38,7 @@ Férié
     
 # Vendredi 06 avril 2018
 * Matin
-    * Veille: ?
+    * Veille: Chronomètre
     * Actu Loraine
     * Projet pédago
 
