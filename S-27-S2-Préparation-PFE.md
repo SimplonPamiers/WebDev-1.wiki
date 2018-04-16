@@ -1,0 +1,43 @@
+# Lundi 30 avril 2018
+* Matin
+    * Veille : 2*kata ''
+    * Actu Loraine
+    * Thème libre (prépa compétence PFE et/ou projet météo)
+
+
+* Après-midi
+    * Standup meeting
+    * Point PFE et titre pro
+    * Thème libre (prépa compétence PFE et/ou projet météo)
+
+
+# Mardi 01 mai 2018
+__férié__
+
+# Mercredi 02 mai 2018
+* Matin
+    * Veille: kata ?
+    * Thème libre (prépa compétence PFE et/ou projet météo)
+
+    
+
+* Après-midi
+    * Standup meeting
+    * Thème libre (prépa compétence PFE et/ou projet météo)
+
+    
+# Jeudi 03 mai 2018
+* Matin
+    * Veille : kata ''
+    * Actu Loraine
+    * Thème libre (prépa compétence PFE et/ou projet météo)
+
+* Après-midi
+    * Standup meeting
+    * Thème libre (prépa compétence PFE et/ou projet météo)
+    
+# Vendredi 04 mai 2018
+__Hackathon Emagma__
+
+Bonnes vacances et bon stage!!!
+Retour le 23 juillet 2018 :)
