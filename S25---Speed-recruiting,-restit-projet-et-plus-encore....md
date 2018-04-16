@@ -20,7 +20,7 @@ __Speed recruiting__
     * Standup meeting
     * Prépa restit projet pédago
 
-# Mercredi 11 avril 2018
+# Mercredi 18 avril 2018
 __Restitution projet__
 * Matin
     * Veille: kata de Pilou
@@ -33,7 +33,7 @@ __Restitution projet__
     * Correction éval C2 et C3
 
     
-# Jeudi 12 avril 2018
+# Jeudi 19 avril 2018
 __Journée TRE @ Sylvie__
 * Matin
     * Veille : kata 'Burger game'
@@ -47,7 +47,7 @@ __Journée TRE @ Sylvie__
     * Montée en compétence PFE et/ou Projet météo
 
     
-# Vendredi 13 avril 2018
+# Vendredi 20 avril 2018
 * Matin
     * Veille: kata 'la roulette de la détente'
     * Actu Loraine
