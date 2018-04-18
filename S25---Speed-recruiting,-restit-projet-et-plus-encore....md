@@ -30,7 +30,8 @@ __Restitution projet__
 
 * Après-midi
     * Standup meeting
-    * Correction éval C2 et C3
+    * Montée en compétence Météon/PFE
+    * 16h RDV FabLab
 
     
 # Jeudi 19 avril 2018
