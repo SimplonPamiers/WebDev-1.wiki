@@ -2,7 +2,7 @@
 * Matin
     * Veille : kata 'Jeu de rôle'
     * Actu Loraine
-    * Thème libre (prépa compétence PFE et/ou projet météo)
+    * Correction éval C2 et C3
 
 
 * Après-midi
