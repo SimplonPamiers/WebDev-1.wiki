@@ -2,7 +2,7 @@
 * Matin
     * Veille : kata 'Jeu de rôle'
     * Actu Loraine
-    * Correction éval C2 et C3
+    * Correction éval C2 et C3 : reportée à mercredi
 
 
 * Après-midi
