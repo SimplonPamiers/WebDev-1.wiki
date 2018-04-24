@@ -13,7 +13,7 @@
 # Mardi 24 Avril 2018
 __entretien individuel : restit C2 et C3 + tableau de suivi v2__
 * Matin
-    * Veille: kata ''
+    * Veille: kata 'Pilou face'
     * Thème libre (prépa compétence PFE et/ou projet météo)
     
 * Après-midi
@@ -23,7 +23,7 @@ __entretien individuel : restit C2 et C3 + tableau de suivi v2__
 # Mercredi 25 avril 2018
 __entretien individuel : restit C2 et C3 + tableau de suivi v2__
 * Matin
-    * Veille: kata ?
+    * Veille: kata 'POO'
     * Thème libre (prépa compétence PFE et/ou projet météo)
 
     
