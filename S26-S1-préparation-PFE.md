@@ -34,16 +34,13 @@ __entretien individuel : restit C2 et C3 + tableau de suivi v2__
 
     
 # Jeudi 26 avril 2018
-__entretien individuel : restit C2 et C3 + tableau de suivi v2__
+__MasterClass Equadex POO__
 * Matin
     * Veille : kata 'Faire une API avec GCharts'
-    * Actu Loraine
-    * Thème libre (prépa compétence PFE et/ou projet météo)
-
+    * MasterClass Equadex POO
+  
 * Après-midi
-    * Standup meeting
-    * TRE @ Sylvie
-    * Thème libre (prépa compétence PFE et/ou projet météo)
+    * MasterClass Equadex POO
     
 # Vendredi 27 avril 2018
 __entretien groupe projet pédagogique : préparer document: planning et suivi, écart de planning....__
