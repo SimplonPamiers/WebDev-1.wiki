@@ -45,7 +45,7 @@ __MasterClass Equadex POO__
 # Vendredi 27 avril 2018
 __entretien groupe projet pédagogique : préparer document: planning et suivi, écart de planning....__
 * Matin
-    * Veille: kata 'Wall city amélioré'
+    * Veille: kata 'Wall city amélioré'+'Composer son potager' avec REACT
     * Actu Loraine
     * Thème libre (prépa compétence PFE et/ou projet météo)
 
