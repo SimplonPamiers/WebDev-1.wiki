@@ -1,12 +1,12 @@
 # Lundi 30 avril 2018
 * Matin
-    * Veille : 2*kata ''
-    * Actu Loraine
-    * Thème libre (prépa compétence PFE et/ou projet météo)
+    * Veille : kata 'les heures dans le monde'
+    * MasterClass BDD @Pilou
 
 
 * Après-midi
     * Standup meeting
+    * Veille : kata 'morpion'
     * Point PFE et titre pro
     * Thème libre (prépa compétence PFE et/ou projet météo)
 
