@@ -38,6 +38,7 @@ __férié__
     
 # Vendredi 04 mai 2018
 __Hackathon Emagma__
+pour l'organisation voir le document suivant : [Hackathon Emagma](https://github.com/SimplonPamiers/WebDev-1/blob/master/HACKATHON%20EMAGMA.pdf)
 
 Bonnes vacances et bon stage!!!
 Retour le 23 juillet 2018 :)
