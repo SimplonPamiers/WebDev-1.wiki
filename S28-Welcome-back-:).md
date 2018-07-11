@@ -16,10 +16,10 @@ __s'il fait beau, nous ferons le REX en extérieur.. Prévoir un pic-nic :)__
     * REX stage
 
 
-# Mardi 01 mai 2018
+# Mardi 24 juillet 2018
 Temps de rédaction pour le dossier de synthèse et le dossier professinnel
 
-# Mercredi 02 mai 2018
+# Mercredi 25 juillet 2018
 * Matin
     * __Evaluation C9__    
 
@@ -28,8 +28,8 @@ Temps de rédaction pour le dossier de synthèse et le dossier professinnel
     * Préparation des contenus de la MasterClass
 
     
-# Jeudi 03 mai 2018
+# Jeudi 26 juillet 2018
 Préparation des contenus de la MasterClass
     
-# Vendredi 04 mai 2018
+# Vendredi 27 juillet 2018
 Préparation des contenus de la MasterClass
