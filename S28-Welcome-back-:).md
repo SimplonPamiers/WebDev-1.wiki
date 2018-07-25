@@ -29,6 +29,7 @@ Temps de rédaction pour le dossier de synthèse et le dossier professinnel
 
     
 # Jeudi 26 juillet 2018
+__Visite de Victor__
 Préparation des contenus de la MasterClass
     
 # Vendredi 27 juillet 2018
