@@ -5,11 +5,11 @@ Vous trouverez toutes les informations utiles sur l'organisation de la formation
 ## Organisation sur l'année
 * La formation : 2 novembre 2017 au 11 octobre 2018
 * Le stage : 14 mai 2018 au 20 juillet 2018
-* La certif : mi-novembre 2018 (les dates précises seront communiquées ultérieurement)
+* La certif : 18 octobre 2018 - AFPA BALMA
 * Les projets pédagogiques:
     * 15 janvier au 2 février 2018
     * 26 mars au 13 avril 2018
-    * Dates de la troisième session à confirmer
+    * 17 au 28 septembre 2018
 * Les vacances:
     * 19 au 23 février 2018 
     * 7 au 11 mai 2018
