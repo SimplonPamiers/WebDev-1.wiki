@@ -8,7 +8,7 @@ Evaluation C7
 Evaluation C7
 
 # Jeudi 02 aout 2018
-MasterClass
+MasterClass Drupal @Vincent & Thomas
     
 # Vendredi 03 aout 2018
-MasterClass
+MasterClass Drupal @Vincent & Thomas
