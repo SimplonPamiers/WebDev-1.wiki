@@ -5,6 +5,7 @@ __deadline: fin août__
 # Mardi 07 août 2018
 TD HumanEvolution
 
+# Mercredi 08 août 2018
 TD HumanEvolution
 
 # Jeudi 09 aout 2018
